@@ -1,0 +1,6 @@
+recordings
+transcriptions
+
+venv/
+
+.env
