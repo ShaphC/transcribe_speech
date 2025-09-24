@@ -24,7 +24,10 @@ It runs **completely offline** on your computer — no internet connection requi
 
 ## Create a Virtual environment
 python3 -m venv venv
-source venv/bin/activate
+
+(On Windows): source venv/Scripts/activate
+
+(On MAC): source venv/bin/activate
 
 
 ## Install Dependencies
